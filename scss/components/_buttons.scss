@@ -1,0 +1,31 @@
+.button {
+  padding: 16px 32px;
+  color: var(--color-primary-light);
+  border: 2px solid var(--color-brand-light);
+  border-radius: 8px;
+  background: var(--color-brand-light);
+  cursor: pointer;
+  font-weight: 600;
+}
+.button:hover {
+  background-color: transparent;
+  color: var(--color-brand-dark);
+}
+.header-button {
+  @media screen and (max-width: $bp-desktop) {
+    display: none;
+  }
+}
+.header-burger {
+  display: none;
+  background-color: transparent;
+  border: none;
+  fill: var(--color-primary-light);
+  width: 24px;
+  height: 24px;
+  padding: 0;
+
+  @media screen and (max-width: $bp-desktop) {
+    display: block;
+  }
+}

@@ -1,0 +1,31 @@
+.hero-section {
+  padding: 272px 0;
+  background-image: linear-gradient(126.97deg, rgba(18.0625, 17.666563034057617, 17.234634399414062, 0.78),rgba(18.0625, 17.666563034057617, 17.234634399414062, 0.6) 64%,rgba(18.0625, 17.666563034057617, 17.234634399414062, 0) 100%),
+ url('../images/Fon.jpg');
+  background-repeat: no-repeat;
+  background-position: center top;
+  background-size: cover;
+
+  @media screen and (max-width: $bp-leptop) {
+    padding: 124px;
+  }
+  @media screen and (min-device-pixel-ratio: 2), (min-resolution: 192dpi), (min-resolution: 2dppx) {
+    background-image: linear-gradient(126.97deg, rgba(18.0625, 17.666563034057617, 17.234634399414062, 0.78),rgba(18.0625, 17.666563034057617, 17.234634399414062, 0.6) 64%,rgba(18.0625, 17.666563034057617, 17.234634399414062, 0) 100%),
+ url('../images/Fon@2x.jpg');
+  }
+}
+.hero-title {
+  margin-bottom: 0;
+  color: var(--color-primary-light);
+  text-align: center;
+  font-size: 128px;
+  font-weight: 900;
+
+  @media screen and (max-width: $bp-leptop) {
+    font-size: 66px;
+    line-height: 1;
+  }
+}
+.hero-title .accent {
+  color: var(--color-brand-light);
+}

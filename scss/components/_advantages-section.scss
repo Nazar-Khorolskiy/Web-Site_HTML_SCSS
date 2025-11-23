@@ -1,0 +1,34 @@
+.advantages-section {
+  background-color: var(--color-brand-light);
+  padding: 16px 0;
+
+  @media screen and (max-width: $bp-leptop) {
+    background-color: var(--color-primary-light);
+  }
+}
+.advantages-list {
+  display: flex;
+  justify-content: space-between;
+  gap: 40px;
+  flex-direction: row;
+  background-color: transparent;
+  padding: 0;
+
+  @media screen and (max-width: $bp-leptop) {
+    flex-direction: column;
+    gap: 16px;
+    background-color: var(--color-copiright2);
+    border-radius: 24px;
+    padding: 24px 40px;
+  }
+}
+.advantages-item {
+  font-weight: 300;
+  font-size: 20px;
+  color: var(--color-primary-light);
+
+  @media screen and (max-width: $bp-leptop) {
+    color: var(--color-primary-dark);
+    font-size: 14px;
+  }
+}

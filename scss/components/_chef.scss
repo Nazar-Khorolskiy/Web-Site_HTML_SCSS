@@ -1,0 +1,81 @@
+.chefs-title {
+  margin: 0 auto 80px;
+  position: relative;
+
+  @media screen and (max-width: $bp-leptop) {
+    margin-bottom: 24px;
+  }
+}
+.chefs-title::before,
+.chefs-title::after {
+  position: absolute;
+  content: '';
+  width: 352px;
+  border: 2px solid var(--color-copiright2);
+  bottom: 24px;
+
+  @media screen and (max-width: $bp-leptop) {
+    display: none;
+  }
+}
+.chefs-title::before {
+  left: 0;
+}
+.chefs-title::after {
+  right: 0;
+}
+.chef-title {
+  margin-bottom: 16px;
+  font-size: 40px;
+  font-weight: 600;
+
+  @media screen and (max-width: $bp-leptop) {
+    font-size: 24px;
+  }
+}
+.chef-foto {
+  border-radius: 4px 4px 4px 200px;
+  width: 240px;
+  box-shadow: -16px 16px 0 0 var(--color-primary-light),
+    -16px 16px 0 2px var(--color-copiright);
+
+  @media screen and (max-width: $bp-leptop) {
+    width: 140px;
+  }
+}
+.chef-list {
+  display: flex;
+  gap: 40px 30px;
+  flex-wrap: wrap;
+  flex-direction: row;
+
+  @media screen and (max-width: $bp-leptop) {
+    gap: 20px;
+    flex-direction: column;
+  }
+}
+.chef-item {
+  flex-basis: calc((100% - 30px) / 2);
+  @media screen and (max-width: $bp-leptop) {
+    flex-basis: none;
+  }
+}
+.chef-card {
+  display: flex;
+  gap: 30px;
+  align-items: flex-start;
+
+  @media screen and (max-width: $bp-leptop) {
+    gap: 16px;
+  }
+}
+.chef-text p {
+  margin-bottom: 24px;
+
+  @media screen and (max-width: $bp-leptop) {
+    font-size: 14px;
+  }
+}
+.chef-text p:last-child {
+  margin-bottom: 0;
+}

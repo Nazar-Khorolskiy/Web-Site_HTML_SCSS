@@ -1,0 +1,34 @@
+.traditions-container {
+  display: flex;
+  justify-content: space-between;
+  gap: 40px;
+  align-items: flex-start;
+}
+.traditions-content {
+  max-width: 710px;
+}
+.traditions-text .brand {
+  color: var(--color-brand-light);
+  font-weight: 600;
+}
+.traditions-text .uppercase {
+  text-transform: uppercase;
+}
+.traditions-section {
+  padding-top: 96px;
+
+  @media screen and (max-width: $bp-leptop) {
+    padding-top: 40px;
+  }
+}
+.traditions-title {
+  margin-bottom: 42px;
+}
+.traditions-section-image {
+  border-radius: 400px 400px 0px 0px;
+  display: block;
+
+  @media screen and (max-width: $bp-leptop) {
+    display: none;
+  }
+}

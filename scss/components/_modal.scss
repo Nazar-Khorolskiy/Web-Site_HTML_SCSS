@@ -1,0 +1,78 @@
+.backdrop {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  padding: 20px 0;
+  background-color: rgba(49, 38, 26, 0.4);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: opacity 0.3s, visibility 0.3s;
+}
+.modal {
+  width: 100%;
+  max-width: 880px;
+  height: 100%;
+  max-height: 880px;
+  background-color: var(--color-primary-light);
+  border-radius: 32px;
+  position: relative;
+  padding: 128px;
+  overflow-y: auto;
+}
+.backdrop.is-hidden {
+  opacity: 0;
+  pointer-events: none;
+  visibility: hidden;
+}
+.modal-btn-close {
+  position: absolute;
+  top: 40px;
+  right: 40px;
+}
+
+.input {
+    padding: 16px 42px;
+    width: 100%;
+    font-size: 16px;
+    line-height: 1.17;
+    border: 1px solid var(--color-copiright);
+    border-radius: 8px;
+    background-color: transparent;
+}
+.input:focus {
+    border-color: var(--color-brand-light);
+    outline: none;
+}
+.form-label {
+    display: block;
+}
+.form-field {
+    margin-bottom: 32px;
+}
+.input::placeholder {
+    color: var(--color-copiright);
+    font-size: 16px;
+    line-height: 1.17;
+}
+.input:focus::placeholder {
+    color: var(--color-primary-dark);
+}
+.form-button {
+    display: block;
+    margin: 0 auto 24px;
+}
+.form-terms {
+    max-width: 220px;
+    font-weight: 500;
+    margin: 0 auto;
+    font-size: 12px;
+    line-height: 1.5;
+    text-align: center;
+}
+.form-terms-link {
+    color: var(--color-primary-dark);
+    text-underline-offset: 2px;
+}
